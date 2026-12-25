@@ -1,5 +1,5 @@
 # v2
-# Name|Category|Image|Description|Url     (խմբագրել՝ ադմին պանելով, Ctrl+F12)
+# Name|Category|Image|Description|Url     
 Death Chase|Popular|5276277971096380632_120.jpg|Death Chase is a 2D side-scrolling combat racing game developed by GameTornado and originally released in 2017 for web browsers and mobile devices (iOS and Android). Players race across obstacle-filled, trap-heavy tracks while battling rival vehicles to finish in the top three and earn stars.|https://www.friv.com/z/games/deathchase/game.html
 Extreme Motorcycle Simulator|Racing|5276277971096380653_120.jpg|Extreme Motorcycle Simulator is a 3D open-world motorcycle racing and driving simulation game developed by AxesInMotion Racing, released for mobile devices (Android and iOS) and Windows PC via Google Play Games.|https://16466586603679375594.playables.usercontent.goog/v/assets/index.html
 Cut the Rope 2|Action|5278316882266111956_121.jpg|Cut the Rope 2 is a physics-based puzzle video game developed and published by ZeptoLab, originally released in December 2013 for iOS and March 2014 for Android. Acting as a direct sequel to the original Cut the Rope, the game follows the candy-loving monster Om Nom as he ventures outside his box to recover his stolen sweets.|https://7mciiffnb83b0.h5games.usercontent.goog/v/3qhier8tskd5g/?origin=https%3A%2F%2Fgamesnacks.com
