@@ -16,3 +16,4 @@ banner:Five Nights at Freddy's|cat_5294244119943261131_120.jpg
 banner:Geometry Dash|cat_5294244119943261127_120.jpg
 banner:Red Ball|cat_5294244119943261126_120.jpg
 banner:Brawl Stars|cat_5294244119943261337_120.jpg
+banner:Find The Vampire|cat_5296617746504296125_120.jpg
