@@ -11,7 +11,8 @@ Shooter|cat_5289534482144764811_120.jpg
 All Games|cat_5289534482144764806_120 (1).jpg
 banner:Minecraft|cat_5294244119943261123_120.jpg
 banner:Roblox|cat_5294244119943261125_120.jpg
-banner:Subway Surfers|cat_5294244119943261124_120.jpg
+banner:Subway Surfers|cat_5294244119943261338_121.jpg
 banner:Five Nights at Freddy's|cat_5294244119943261131_120.jpg
 banner:Geometry Dash|cat_5294244119943261127_120.jpg
 banner:Red Ball|cat_5294244119943261126_120.jpg
+banner:Brawl Stars|cat_5294244119943261337_120.jpg
